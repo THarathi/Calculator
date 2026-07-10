@@ -99,7 +99,7 @@
 
 
     let text=document.getElementById('content');
-    document.addEventListener('keydown',function(e){
+    document.addEventListener('keyup',function(e){
       const type=e.key;
       if(type>='0' && type<='9' || ['+','-','*','/','%','.'].includes(type)){
         text.value=text.value+type;
